@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 1
+names: ['car']
+
+roboflow:
+  workspace: alens-workspace-s7jbl
+  project: parking_car_detector
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/alens-workspace-s7jbl/parking_car_detector/dataset/1
